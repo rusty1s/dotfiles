@@ -15,6 +15,11 @@ Host spark-remote
   User rusty1s
   IdentityFile ~/.ssh/id_spark
 
+Host aws-iad
+    HostName aws-iad-cs-002-login-01.nvidia.com
+    User mfey
+    IdentityFile ~/.ssh/id_nvidia
+
 Host nvdl-code dlcluster
     StrictHostKeyChecking no
     UserKnownHostsFile /dev/null
